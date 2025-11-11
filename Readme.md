@@ -1,6 +1,3 @@
-Tarea 11_SXE
-Paso 1
-
 ### Configuracion del fichero
 
 Creamos un fichero docker-compose.yml con e
